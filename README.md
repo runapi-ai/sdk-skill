@@ -78,7 +78,7 @@ runs, use the RunAPI CLI skill instead: https://github.com/runapi-ai/cli-skill.
 
 ## Links
 
-- SDK docs: https://runapi.ai/docs#runapi-sdks
+- SDK docs: https://runapi.ai/docs/resources/sdks
 - Model catalog: https://runapi.ai/models
 - Repository: https://github.com/runapi-ai/sdk-skill
 
