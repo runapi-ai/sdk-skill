@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.2.7](https://github.com/runapi-ai/sdk-skill/releases/tag/v0.2.7) - 2026-08-10
+
+### Changed
+- Complete marketplace distribution for the RunAPI SDK skill.
+
+
 ## [v0.2.6](https://github.com/runapi-ai/sdk-skill/releases/tag/v0.2.6) - 2026-06-18
 
 ### Changed

@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-  Choose the right RunAPI model SDK package for JavaScript, Ruby, or Go.
+  Choose the right RunAPI Provider Client package for JavaScript, Python, Ruby, Go, Java, or PHP.
 </p>
 
 <p align="center">
-  <a href="https://runapi.ai/models"><strong>Model SDKs</strong></a> · <a href="https://www.skills.sh/runapi-ai"><strong>Agent Skills</strong></a> · <a href="https://github.com/runapi-ai/core-sdk"><strong>Core SDK</strong></a>
+  <a href="https://runapi.ai/models"><strong>Provider Clients</strong></a> · <a href="https://www.skills.sh/runapi-ai"><strong>Agent Skills</strong></a> · <a href="https://github.com/runapi-ai/core-sdk"><strong>Core SDK</strong></a>
 </p>
 
 <div align="center">
@@ -27,7 +27,7 @@
 </div>
 <br/>
 
-Choose and install the right RunAPI model SDK for JavaScript, Ruby, or Go. This skill helps Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents pick the correct SDK package and link to public docs.
+Choose and install the right RunAPI Provider Client package for JavaScript, Python, Ruby, Go, Java, or PHP. This skill helps Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents pick the correct SDK package and link to public docs.
 
 The canonical agent file is `skills/runapi-sdk/SKILL.md`.
 
@@ -59,9 +59,15 @@ npm install @runapi.ai/kling        # Kling video generation
 npm install @runapi.ai/suno         # Suno music generation
 npm install @runapi.ai/flux-kontext # Flux Kontext image generation
 npm install @runapi.ai/elevenlabs   # ElevenLabs audio
+pip install runapi-suno             # Suno music generation for Python
+gem install runapi-suno             # Suno music generation for Ruby
+go get github.com/runapi-ai/suno-sdk/go@latest # Suno music generation for Go
+composer require runapi-ai/kling    # Kling video generation for PHP
+composer require runapi-ai/suno     # Suno music generation for PHP
+# Java artifact: ai.runapi:runapi-suno
 ```
 
-All RunAPI model SDKs share `@runapi.ai/core` for HTTP primitives and error types.
+All RunAPI Provider Client packages share a language-specific core package such as `@runapi.ai/core`, `runapi-core`, `ai.runapi:runapi-core`, or `runapi-ai/core` for HTTP primitives and error types.
 
 Generated file URLs returned by RunAPI are temporary. For production
 integrations, download and store images, videos, audio, or other generated
@@ -69,8 +75,8 @@ files in your own durable storage within 7 days.
 
 ## Use this skill when
 
-- A user asks which JavaScript, Ruby, or Go RunAPI SDK package to install.
-- A user asks why each model has its own model SDK repository.
+- A user asks which JavaScript, Python, Ruby, Go, Java, or PHP RunAPI SDK package to install.
+- A user asks why each model has its own Provider Client repository.
 - An agent needs to route pricing or documentation links without guessing URL shapes.
 
 For one-off generation, manual smoke tests, debugging, or user-requested CLI
