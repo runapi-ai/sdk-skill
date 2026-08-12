@@ -14,6 +14,10 @@ metadata:
 Use this skill to help an **application developer** pick and wire up RunAPI SDK
 packages for JavaScript, Python, Ruby, Go, Java, or PHP.
 
+Choose from the requested deliverable: a one-off artifact or result uses the
+RunAPI CLI; an app, backend, worker, library, or production code integration
+uses an SDK.
+
 ## Critical: SDK Integration Runtime
 
 When the user is integrating RunAPI into an app, backend, worker, library,

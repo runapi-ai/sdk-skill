@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.2.8](https://github.com/runapi-ai/sdk-skill/releases/tag/v0.2.8) - 2026-08-12
+
+### Changed
+- Route application and production integrations through SDKs while directing one-off results to the RunAPI CLI.
+
+
 ## [v0.2.7](https://github.com/runapi-ai/sdk-skill/releases/tag/v0.2.7) - 2026-08-10
 
 ### Changed
